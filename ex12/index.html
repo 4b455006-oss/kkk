@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>耀廷選物店｜線上訂購商城</title>
+
+<!-- Font Awesome 4 -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Microsoft JhengHei", sans-serif;
+    background: #fff8f0;
+    color: #514238;
+}
+
+header {
+    background: #b98269;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin: 0 0 10px;
+}
+
+header p {
+    font-size: 17px;
+}
+
+.container {
+    width: 90%;
+    max-width: 950px;
+    margin: 35px auto;
+    text-align: center;
+}
+
+.shop-icon {
+    font-size: 42px;
+    color: #c28d70;
+    margin-bottom: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin: 25px auto;
+}
+
+caption {
+    font-size: 23px;
+    font-weight: bold;
+    padding: 15px;
+}
+
+th {
+    background: #d9a58b;
+    color: white;
+    padding: 16px 8px;
+    font-size: 18px;
+    text-align: center;
+    border: 1px solid #b98269;
+}
+
+td {
+    border: 1px solid #d8c3b5;
+    padding: 15px 8px;
+    text-align: center;
+    font-size: 16px;
+}
+
+.product-img {
+    width: 125px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+input[type="number"] {
+    width: 85px;
+    padding: 9px;
+    font-size: 17px;
+    text-align: center;
+    border: 1px solid #c99c83;
+    border-radius: 7px;
+}
+
+.total-row {
+    background: #fff0e5;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.total-price {
+    color: #bd634b;
+    font-size: 25px;
+}
+
+.submit-btn {
+    background: #a85f48;
+    color: white;
+    border: none;
+    padding: 17px 55px;
+    font-size: 25px;
+    font-weight: bold;
+    border-radius: 12px;
+    cursor: pointer;
+    margin: 20px;
+}
+
+.submit-btn:hover {
+    background: #81432f;
+}
+
+footer {
+    background: #76564b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+    line-height: 2;
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 96%;
+    }
+
+    .product-img {
+        width: 75px;
+        height: 75px;
+    }
+
+    th, td {
+        padding: 8px 3px;
+        font-size: 13px;
+    }
+
+    input[type="number"] {
+        width: 65px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1><i class="fa fa-shopping-bag"></i> 耀廷選物店</h1>
+    <p>Yo Ting Shop｜挑選生活中的小美好</p>
+</header>
+
+<div class="container">
+
+    <div class="shop-icon">
+        <i class="fa fa-heart"></i>
+        <i class="fa fa-star"></i>
+        <i class="fa fa-gift"></i>
+    </div>
+
+    <h2>線上商品訂購單</h2>
+    <p>歡迎光臨！選擇喜歡的商品，開始購物吧！</p>
+
+    <form id="orderForm">
+
+    <table>
+        <caption>商品清單</caption>
+
+        <tr>
+            <th>商品名稱</th>
+            <th>商品圖片</th>
+            <th>單價</th>
+            <th>購買數量</th>
+            <th>小計</th>
+        </tr>
+
+        <tr>
+            <td>珍珠奶茶</td>
+            <td>
+                <img class="product-img"
+                src="1.jpg"
+                alt="珍珠奶茶">
+            </td>
+            <td>$85</td>
+            <td>
+                <input type="number" min="0" max="999"
+                value="0" class="quantity" data-price="85">
+            </td>
+            <td class="subtotal">$0</td>
+        </tr>
+
+        <tr>
+            <td>耀廷巧克力蛋糕蛋糕</td>
+            <td>
+                <img class="product-img"
+                src="2.jpg"
+                alt="耀廷巧克力蛋糕蛋糕">
+            </td>
+            <td>$120</td>
+            <td>
+                <input type="number" min="0" max="999"
+                value="0" class="quantity" data-price="120">
+            </td>
+            <td class="subtotal">$0</td>
+        </tr>
+
+        <tr>
+            <td>精品耀廷拿鐵</td>
+            <td>
+                <img class="product-img"
+                src="3.jpg"
+                alt="精品耀廷拿鐵">
+            </td>
+            <td>$95</td>
+            <td>
+                <input type="number" min="0" max="999"
+                value="0" class="quantity" data-price="95">
+            </td>
+            <td class="subtotal">$0</td>
+        </tr>
+
+        <tr class="total-row">
+            <td colspan="4">商品合計</td>
+            <td class="total-price" id="total">$0</td>
+        </tr>
+
+    </table>
+
+    <button type="submit" class="submit-btn">
+        <i class="fa fa-floppy-o"></i>
+        存檔送出
+    </button>
+
+    </form>
+
+    <p>
+        <i class="fa fa-truck"></i> 貼心配送　
+        <i class="fa fa-gift"></i> 精美包裝　
+        <i class="fa fa-smile-o"></i> 開心購物
+    </p>
+
+</div>
+
+<footer>
+    <i class="fa fa-cloud"></i> 耀廷選物店 YO Ting Shop
+    <br>
+    學號：4B455006
+    <br>
+    姓名：王耀廷
+    <br>
+    © 2026 Yo Ting Shop. All Rights Reserved.
+</footer>
+
+<script>
+const quantities = document.querySelectorAll(".quantity");
+
+function calculateTotal() {
+    let total = 0;
+
+    quantities.forEach(function(input) {
+        let quantity = Number(input.value);
+
+        if (!Number.isFinite(quantity)) quantity = 0;
+
+        quantity = Math.max(0, Math.min(999, Math.floor(quantity)));
+        input.value = quantity;
+
+        const price = Number(input.dataset.price);
+        const subtotal = price * quantity;
+
+        input.closest("tr").querySelector(".subtotal").textContent =
+            "$" + subtotal.toLocaleString("en-US");
+
+        total += subtotal;
+    });
+
+    document.getElementById("total").textContent =
+        "$" + total.toLocaleString("en-US");
+}
+
+quantities.forEach(function(input) {
+    input.addEventListener("input", calculateTotal);
+    input.addEventListener("change", calculateTotal);
+});
+
+document.getElementById("orderForm").addEventListener("submit",
+function(event) {
+    event.preventDefault();
+
+    calculateTotal();
+
+    const total = document.getElementById("total").textContent;
+
+    alert("訂購資料已確認！\n訂單總金額：" + total);
+});
+
+calculateTotal();
+</script>
+
+</body>
+</html>
