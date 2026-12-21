@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>籃球知識 Q&A</title>
+
+    <!-- W3.CSS -->
+    <link rel="stylesheet"
+    href="https://www.w3schools.com/w3css/4/w3.css">
+
+    <!-- jQuery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <style>
+        body {
+            background-color: #20252b;
+            font-family: "Microsoft JhengHei", sans-serif;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #242424, #59402e);
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+            border-bottom: 5px solid #f28c28;
+        }
+
+        .header h1 {
+            font-size: 38px;
+            font-weight: bold;
+        }
+
+        .question {
+            background-color: #f28c28;
+            color: white;
+            padding: 20px;
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 8px;
+        }
+
+        .question:hover {
+            background-color: #d87316;
+        }
+
+        .answer {
+            display: none;
+            background-color: #ffffff;
+            color: #333333;
+            padding: 25px;
+            font-size: 17px;
+            line-height: 1.8;
+            border-left: 7px solid #f28c28;
+            border-radius: 5px;
+        }
+
+        .footer {
+            background-color: #111111;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+        .content {
+            max-width: 850px;
+            margin: auto;
+            padding: 20px;
+        }
+    </style>
+
+    <script>
+        $(document).ready(function(){
+
+            $("#q1").click(function(){
+                $("#a1").slideToggle("slow");
+            });
+
+            $("#q2").click(function(){
+                $("#a2").slideToggle("slow");
+            });
+
+            $("#q3").click(function(){
+                $("#a3").slideToggle("slow");
+            });
+
+        });
+    </script>
+</head>
+
+<body>
+
+    <!-- 網頁標題 -->
+    <header class="header">
+        <h1> 籃球知識 Q&A</h1>
+        <h3>Basketball Knowledge</h3>
+        <p>熱愛籃球，了解籃球，享受比賽！</p>
+    </header>
+
+    <div class="content">
+
+        <div class="w3-panel w3-card w3-white">
+            <h2> 籃球小知識</h2>
+            <p>
+                籃球不只是運動，也是一種團隊合作的精神。
+                以下整理三個基本籃球問題，
+                點擊問題即可查看答案！
+            </p>
+        </div>
+
+        <!-- 第一題 -->
+        <div id="q1" class="question">
+            Q1：籃球比賽每隊有幾個人？
+        </div>
+
+        <div id="a1" class="answer">
+            <b>答案：</b>
+            正式的五人制籃球比賽，每隊在場上同時有五名球員。
+            球員需要透過傳球、運球及投籃互相配合，
+            才能爭取得分並贏得比賽。
+        </div>
+
+        <!-- 第二題 -->
+        <div id="q2" class="question">
+            Q2：什麼情況下可以得到三分球？
+        </div>
+
+        <div id="a2" class="answer">
+            <b>答案：</b>
+            當球員在三分線外出手投籃，
+            並且雙腳沒有踩到三分線，
+            最後成功將球投進籃框，就可以得到三分。
+            如果踩到三分線，則計算兩分球。
+        </div>
+
+        <!-- 第三題 -->
+        <div id="q3" class="question">
+            Q3：什麼是進攻籃板？
+        </div>
+
+        <div id="a3" class="answer">
+            <b>答案：</b>
+            當進攻球員投籃沒有命中，
+            球彈出籃框後，由同一隊的球員搶到球，
+            就稱為進攻籃板。
+            搶下進攻籃板可以讓球隊獲得再次進攻的機會。
+        </div>
+
+    </div>
+
+    <!-- 頁尾 -->
+    <footer class="footer">
+        <h3> Basketball Life</h3>
+        <p>製作者：王耀廷</p>
+        <p>學號：4B455006SS</p>
+        <p>熱愛籃球，持續進步。</p>
+    </footer>
+
+</body>
+</html>
